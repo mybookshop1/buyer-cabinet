@@ -1,0 +1,52 @@
+@import '@fontsource-variable/manrope';
+@import 'tailwindcss';
+
+/* Палитра варианта D: тёмно-зелёный + лайм, нейтрали с зелёным подтоном. */
+@theme {
+  --font-sans: 'Manrope Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-forest: #0e2a22;
+  --color-forest-2: #173b30;
+  --color-forest-3: #24453a;
+  --color-forest-line: #3e5f53;
+  --color-mist: #a9c2b8;
+  --color-mist-2: #cfe0d8;
+
+  --color-lime: #d4f77a;
+  --color-lime-soft: #eef8d6;
+  --color-lime-ink: #2f4a0b;
+
+  --color-amber: #ffc861;
+  --color-amber-soft: #fff0cf;
+  --color-amber-tint: #fffaee;
+  --color-amber-ink: #6b4200;
+  --color-amber-deep: #3a2600;
+
+  --color-ok-soft: #ddf1e6;
+  --color-ok: #17744c;
+
+  --color-ground: #eef1ef;
+  --color-line: #dce2df;
+  --color-line-2: #b9c4bf;
+  --color-panel: #f6f8f7;
+  --color-ink: #12201b;
+  --color-ink-2: #22302b;
+  --color-ink-3: #3b4944;
+  --color-muted: #5e6b66;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ground font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-lime-ink);
+    outline-offset: 2px;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+}
